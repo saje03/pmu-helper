@@ -257,10 +257,10 @@ with tab1:
         st.write(f"{n} குதிரைகள் ஓடுகின்றன - Simple Placé முதல் {n_paid} இடங்களுக்குப் பணம் தரும்.")
 
         st.subheader("Couple Place கூட்டாளி (ஒன்றைத் தேர்ந்தெடுங்கள்)")
-        st.dataframe(df.iloc[1:3], width="stretch")
+        st.dataframe(df.iloc[1:3], width="stretch", hide_index=True)
 
         st.subheader("எல்லாக் குதிரைகளும்")
-        st.dataframe(df, width="stretch")
+        st.dataframe(df, width="stretch", hide_index=True)
 
 with tab2:
     st.write("கடந்த நாட்களில் anchor place ஆனதா? Simple Placé-இல் 1€ கட்டியிருந்தால் லாபம் என்ன?")
@@ -306,4 +306,4 @@ with tab2:
                         "Score": df.iloc[0]["Safety"], "Label": label,
                         "Placed": placed, "Return": payout,
                     })
-            bar.progress(i / days_back)
+ 
