@@ -306,4 +306,4 @@ with tab2:
                         "Score": df.iloc[0]["Safety"], "Label": label,
                         "Placed": placed, "Return": payout,
                     })
-            bar.progress(i / days_b
+            bar.progress(i / days_back)
